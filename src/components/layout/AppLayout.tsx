@@ -281,7 +281,7 @@ export default function AppLayout({
       >
         <div className="px-6 pb-6 pt-8">
           <img
-            src="/pwa-192x192.png"
+            src="/icons/pwa-192.png"
             alt=""
             width={44}
             height={44}
@@ -326,7 +326,7 @@ export default function AppLayout({
       <header className="sticky top-0 z-30 flex h-16 items-center justify-between border-b border-zinc-200 bg-white/95 px-4 shadow-sm backdrop-blur lg:hidden">
         <div className="flex items-center gap-3">
           <img
-            src="/pwa-192x192.png"
+            src="/icons/pwa-192.png"
             alt=""
             width={36}
             height={36}
@@ -386,7 +386,7 @@ export default function AppLayout({
         <div className="flex items-start justify-between px-5 pb-5 pt-7">
           <div>
             <img
-              src="/pwa-192x192.png"
+              src="/icons/pwa-192.png"
               alt=""
               width={40}
               height={40}
