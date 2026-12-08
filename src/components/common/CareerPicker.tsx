@@ -37,7 +37,7 @@ export default function CareerPicker({ careers, onPick }: CareerPickerProps) {
         aria-labelledby="career-picker-title"
         className="max-h-[92vh] w-full max-w-lg overflow-y-auto rounded-t-3xl bg-white p-6 shadow-2xl sm:rounded-3xl sm:p-8"
       >
-        <img src="/pwa-192x192.png" alt="" width={48} height={48} className="h-12 w-12 rounded-xl" />
+        <img src="/icons/pwa-192.png" alt="" width={48} height={48} className="h-12 w-12 rounded-xl" />
 
         <h2 id="career-picker-title" className="mt-5 text-2xl font-extrabold tracking-tight text-zinc-950">
           ¿Qué carrera estudiás?

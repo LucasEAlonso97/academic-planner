@@ -12,8 +12,11 @@ export default defineConfig({
       registerType: "autoUpdate",
 
       includeAssets: [
-        "favicon.png",
-        "apple-touch-icon.png",
+        "favicon.ico",
+        "icons/favicon.svg",
+        "icons/favicon-16.png",
+        "icons/favicon-32.png",
+        "icons/apple-touch-icon.png",
       ],
 
       manifest: {
@@ -34,17 +37,17 @@ export default defineConfig({
 
         icons: [
           {
-            src: "/pwa-192x192.png",
+            src: "/icons/pwa-192.png",
             sizes: "192x192",
             type: "image/png",
           },
           {
-            src: "/pwa-512x512.png",
+            src: "/icons/pwa-512.png",
             sizes: "512x512",
             type: "image/png",
           },
           {
-            src: "/pwa-maskable-512x512.png",
+            src: "/icons/pwa-maskable-512.png",
             sizes: "512x512",
             type: "image/png",
             purpose: "maskable",
